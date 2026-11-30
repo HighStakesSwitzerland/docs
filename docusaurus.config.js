@@ -55,6 +55,7 @@ const config = {
   {
     navbar: {
       items: [
+        { type: 'localeDropdown', position: 'left' },
         {
           type: 'html',
           value:
